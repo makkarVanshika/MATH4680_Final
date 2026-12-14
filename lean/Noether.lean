@@ -1,1 +1,3 @@
-import Noether.Basic
+module
+
+public import Noether.Basic
