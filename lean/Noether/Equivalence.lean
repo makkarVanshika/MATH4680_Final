@@ -129,3 +129,13 @@ theorem paper_iff_modern (G : Subgroup (GL (Fin n) K)) [Fintype G] :
     exact (hμdeg.trans hdeg).trans hcard.le
 
 end Noether
+
+/-! ## Axioms used
+
+Every theorem in this file should depend only on `propext`, `Classical.choice` and `Quot.sound` (no `sorryAx`). -/
+
+#print axioms Noether.aeval_row_eq_linearSubst
+#print axioms Noether.isAbsoluteInvariant_iff_mem
+#print axioms Noether.totalDegree_row_le
+#print axioms Noether.totalDegree_J_le
+#print axioms Noether.paper_iff_modern

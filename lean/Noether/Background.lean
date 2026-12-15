@@ -82,3 +82,13 @@ instance : SMulCommClass (GL (Fin n) K) K (MvPolynomial (Fin n) K) :=
   SMulCommClass.symm _ _ _
 
 end Noether
+
+/-! ## Axioms used
+
+Every theorem in this file should depend only on `propext`, `Classical.choice` and `Quot.sound` (no `sorryAx`). -/
+
+#print axioms Noether.linearSubst_X
+#print axioms Noether.linearSubst_one
+#print axioms Noether.linearSubst_comp
+#print axioms Noether.linearSubst_linearSubst
+#print axioms Noether.GL_smul_def

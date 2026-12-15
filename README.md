@@ -5,7 +5,11 @@ Math. Ann. 77 (1916), 89–92.
 
 - `sources/` — the paper (English translation).
 - `lean/` — the Lean 4 / Mathlib development (`cd lean && lake build`).
-- `tools/` — helper scripts. `tools/install_lean.sh` installs the toolchain, Mathlib and its cache.
+- `tools/` — helper scripts:
+  - `tools/install_lean.sh` installs the toolchain, Mathlib and its cache;
+  - `tools/check_axioms.sh` builds and prints the axioms of the main theorems;
+  - `tools/gen_axiom_sections.py` regenerates the "Axioms used" section (`#print axioms` for
+    every theorem) at the bottom of each Lean file — rerun it after adding theorems.
 
 ## Structure of the Lean development
 

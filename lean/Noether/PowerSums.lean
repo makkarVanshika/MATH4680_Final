@@ -194,3 +194,15 @@ theorem sum_aeval_eq (f : MvPolynomial (Fin n) K) :
 end Rows
 
 end Noether
+
+/-! ## Axioms used
+
+Every theorem in this file should depend only on `propext`, `Classical.choice` and `Quot.sound` (no `sorryAx`). -/
+
+#print axioms Noether.esymm_mem_psumGen
+#print axioms Noether.psum_mem_psumGen
+#print axioms Noether.sum_pow_mem_adjoin
+#print axioms Noether.prod_C_mul_X_pow
+#print axioms Noether.coeff_sum_pow
+#print axioms Noether.rowPowerSum_mem_adjoin
+#print axioms Noether.sum_aeval_eq

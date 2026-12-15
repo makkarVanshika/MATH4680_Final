@@ -208,3 +208,18 @@ theorem noether_bound [Finite G] : Statement G := by
     exact ν.2
 
 end Noether.Modern
+
+/-! ## Axioms used
+
+Every theorem in this file should depend only on `propext`, `Classical.choice` and `Quot.sound` (no `sorryAx`). -/
+
+#print axioms Noether.Modern.smul_eq_aeval
+#print axioms Noether.Modern.sum_smul_mem
+#print axioms Noether.Modern.reynolds_mem
+#print axioms Noether.Modern.reynolds_eq_self
+#print axioms Noether.Modern.sum_smul_eq
+#print axioms Noether.Modern.reynolds_eq_sum
+#print axioms Noether.Modern.rowPowerSum_mem
+#print axioms Noether.Modern.totalDegree_orbitRow_le
+#print axioms Noether.Modern.totalDegree_rowPowerSum_le
+#print axioms Noether.Modern.noether_bound

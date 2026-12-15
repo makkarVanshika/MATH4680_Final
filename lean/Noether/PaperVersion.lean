@@ -138,3 +138,13 @@ theorem noether_paper : Statement G := by
     (rowPowerSum_mem_adjoin (K := K) (fun A : G => row (A : GL (Fin n) K)) ⇑μ) _) _
 
 end Noether.Paper
+
+/-! ## Axioms used
+
+Every theorem in this file should depend only on `propext`, `Classical.choice` and `Quot.sound` (no `sorryAx`). -/
+
+#print axioms Noether.Paper.aeval_row_row
+#print axioms Noether.Paper.J_eq_rowPowerSum
+#print axioms Noether.Paper.isAbsoluteInvariant_J
+#print axioms Noether.Paper.card_smul_eq_sum_J
+#print axioms Noether.Paper.noether_paper
